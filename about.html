@@ -30,6 +30,8 @@
       position: sticky;
       top: calc(var(--nav-height) + var(--space-8));
     }
+    /* Stacked on tablets/phones: a pinned quote would float over the story text. */
+    @media (max-width: 900px) { .story-quote { position: static; } }
 
     .blockquote {
       position: relative;
